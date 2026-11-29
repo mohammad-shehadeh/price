@@ -1,6 +1,5 @@
 N\A/Pova 7 5G 256|8/880/undefined
 N\A/Spark 50 128|4/440/undefined
-N\A/POP 20C 64|4/370/undefined
 N\A/Go3 128|4/400/undefined
 Honor/X9E pro 256|8/1500/undefined
 MI/NOTE 17 pro max 256|8/1420/undefined
@@ -70,4 +69,5 @@ Nokia/H2163 كشاف صيني |/35/https://s9.pik.ba/galerija/2021-04/26/06/slik
 MI/REDMI A7 pro 128|4/420/undefined
 Honor/400 512|12/Aa/https://res.cloudinary.com/dygc5b8cn/image/upload/v1749890166/zudnes5gdxiihzll14p1.jpg
 samsung/S26 ultra 256|12/Aa/https://res.cloudinary.com/dygc5b8cn/image/upload/v1772910348/muxhmjpfgfumtsowyv69.webp
+N\A/POP 20C 64|4/370/undefined
 N\A/A17 pro max 128|3/300/https://res.cloudinary.com/dygc5b8cn/image/upload/v1771316250/nvlfmrrgmghfglzr3t5x.webp
