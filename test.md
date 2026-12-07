@@ -6,7 +6,7 @@ MI/NOTE 17 pro max 256|8/1450/undefined
 MI/NOTE 17 pro 256|12/1250/undefined
 MI/NOTE 17 256|8/850/undefined
 samsung/A57 512|12/Aa/undefined
-samsung/A57 256|8/1300/undefined
+samsung/A57 256|8/1500/undefined
 samsung/A37 256|12/1180/undefined
 samsung/A27 128|6/Aa/undefined
 MI/A7 pro 128|4/460/undefined
