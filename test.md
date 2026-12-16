@@ -3,7 +3,7 @@ N\A/Spark 50 128|4/440/undefined
 N\A/Go3 128|4/400/undefined
 Honor/X9E pro 256|8/1500/undefined
 MI/NOTE 17 pro max 256|8/1450/undefined
-MI/NOTE 17 pro 256|12/1250/undefined
+MI/NOTE 17 pro 256|12/1350/undefined
 MI/NOTE 17 256|8/850/undefined
 samsung/A57 512|12/Aa/undefined
 samsung/A57 256|8/1500/undefined
