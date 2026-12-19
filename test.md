@@ -10,8 +10,8 @@ samsung/A57 256|8/1500/undefined
 samsung/A37 256|12/1180/undefined
 samsung/A27 128|6/Aa/undefined
 MI/A7 pro 128|4/460/undefined
-Honor/T10 64|4/330/undefined
 MI/REDMI PAD 2 256|8/Aa/undefined
+Honor/T10 64|4/330/undefined
 MI/REDMI A7 pro 128|4/460/undefined
 MI/REDMI PAD 2 Pro 256|8/Aa/undefined
 MI/X8 PRO MAX 512|12/1900/undefined
@@ -66,7 +66,6 @@ ZTE/nubia Music 128 |/Aa/https://promart.vteximg.com.br/arquivos/ids/8633792-100
 ZTE/nubia V60 design 256|16/370/https://www.innwa.com.mm/storage/product/1430/202408181124zte-blade-v60-design-blue.webp
 ZTE/nubia V60 256|20/460/https://www.innwa.com.mm/storage/product/1430/202408181124zte-blade-v60-design-blue.webp
 Nokia/H2163 كشاف صيني |/35/https://s9.pik.ba/galerija/2021-04/26/06/slika-2830089-6086f09649711-velika.jpg
-MI/REDMI A7 pro 128|4/420/undefined
 Honor/400 512|12/Aa/https://res.cloudinary.com/dygc5b8cn/image/upload/v1749890166/zudnes5gdxiihzll14p1.jpg
 samsung/S26 ultra 256|12/Aa/https://res.cloudinary.com/dygc5b8cn/image/upload/v1772910348/muxhmjpfgfumtsowyv69.webp
 N\A/POP 20C 64|4/370/undefined
