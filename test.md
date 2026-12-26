@@ -2,20 +2,19 @@ N\A/Pova 7 5G 256|8/880/undefined
 N\A/Spark 50 128|4/440/undefined
 N\A/Go3 128|4/400/undefined
 Honor/X9E pro 256|8/1500/undefined
-MI/NOTE 17 pro max 256|8/1450/undefined
+MI/NOTE 17 pro max 256|8/1500/undefined
 MI/NOTE 17 pro 256|12/1350/undefined
 MI/NOTE 17 256|8/850/undefined
 samsung/A57 512|12/Aa/undefined
 samsung/A57 256|8/1600/undefined
 samsung/A37 256|12/1250/undefined
 samsung/A27 128|6/Aa/undefined
-MI/A7 pro 128|4/460/undefined
 MI/REDMI PAD 2 256|8/Aa/undefined
 Honor/T10 64|4/330/undefined
-MI/REDMI A7 pro 128|4/460/undefined
+MI/REDMI A7 pro 128|4/470/undefined
 MI/REDMI PAD 2 Pro 256|8/Aa/undefined
 MI/X8 PRO MAX 512|12/1900/undefined
-MI/NOTE 70 +AIR PUDS 256|8/550/undefined
+MI/NOTE 70 +AIR PUDS 256|8/Aa/undefined
 Honor/X8D 256|8/850/undefined
 Honor/X5C 128|4/Aa/undefined
 Honor/X6C 256|6/Aa/undefined
@@ -23,7 +22,7 @@ Honor/PLAY 10 64|3/Aa/https://res.cloudinary.com/dygc5b8cn/image/upload/v1773488
 N\A/X26 ultra 128|6/350/https://res.cloudinary.com/dygc5b8cn/image/upload/v1771316270/jof5pzc5icvsuecqihdd.webp
 samsung/Tap A11+ 5G 256|8/Aa/https://res.cloudinary.com/dygc5b8cn/image/upload/v1771082599/b497on9imix4xsaztlvf.png
 Honor/X7D 256|8/Aa/https://res.cloudinary.com/dygc5b8cn/image/upload/v1769508671/xkjcincirbyzfyqyfg3s.png
-MI/NOTE 15 PRO 512|12/1100/https://res.cloudinary.com/dygc5b8cn/image/upload/v1769083954/ytytfhodxytzcrqr1pcz.jpg
+MI/NOTE 15 PRO 512|12/1200/https://res.cloudinary.com/dygc5b8cn/image/upload/v1769083954/ytytfhodxytzcrqr1pcz.jpg
 MI/NOTE 15 PRO 256|8/Aa/https://res.cloudinary.com/dygc5b8cn/image/upload/v1769083899/cxucuyswalsqf24gqprl.webp
 MI/NOTE 15 256|8/770/https://res.cloudinary.com/dygc5b8cn/image/upload/v1769083825/bytesdd6t344fn7bnhou.jpg
 Nokia/Nokia 108 4G ori |/Aa/https://res.cloudinary.com/dygc5b8cn/image/upload/v1768648661/gat9whx1e07qi9ilswpg.webp
@@ -53,10 +52,6 @@ samsung/A07 128|4/470/https://res.cloudinary.com/dygc5b8cn/image/upload/v1756559
 Honor/400 LITE 256|8/850/https://res.cloudinary.com/dygc5b8cn/image/upload/v1754815540/i5mtqw9pbcm7nstx5wy1.jpg
 Honor/400 pro 512|12/Aa/https://res.cloudinary.com/dygc5b8cn/image/upload/v1749889558/fmzaah1o7lludxn31jts.jpg
 samsung/S26 ultra 512|12/Aa/https://res.cloudinary.com/dygc5b8cn/image/upload/v1772910347/z35p8zr82lup8f1svbfz.webp
-MI/Redmi 13X 256|8/Aa/https://res.cloudinary.com/dygc5b8cn/image/upload/v1753791535/a13rrdzxc1i0gtxd5b6f.png
-MI/redmi A5 128|4/Aa/https://media.ldlc.com/r1600/ld/products/00/06/22/87/LD0006228768.jpg
-MI/Redmi A5 64|3/Aa/https://res.cloudinary.com/dygc5b8cn/image/upload/v1745846501/huvlm2coxnrudfzwmhtm.jpg
-MI/Redmi 15 256|8/Aa/https://res.cloudinary.com/dygc5b8cn/image/upload/v1759304172/u2xrt2uhefd3tbhmjroe.webp
 MI/extender AC1200 |/100/https://www.smartbox.am/webroot/myfiles/images/products/ac1200/3ffafe36-ccb4-4dfe-87db-2f546a39b1b5.png
 ZTE/A35e 64|4/Aaa/https://res.cloudinary.com/dygc5b8cn/image/upload/v1757492442/l9tkbpeovqme0pxjrsrm.webp
 ZTE/A75 256|14/Aa/https://m.media-amazon.com/images/I/81lUzTar8HL.jpg
